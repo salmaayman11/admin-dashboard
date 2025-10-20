@@ -1,0 +1,22 @@
+[
+  { "id": 1, "name": "Alice", "email": "alice@example.com", "sales": 500, "date": "2024-10-01" },
+  { "id": 2, "name": "Bob", "email": "bob@example.com", "sales": 300, "date": "2024-10-02" },
+  { "id": 3, "name": "Charlie", "email": "charlie@example.com", "sales": 700, "date": "2024-10-03" },
+  { "id": 4, "name": "Diana", "email": "diana@example.com", "sales": 450, "date": "2024-10-04" },
+  { "id": 5, "name": "Eve", "email": "eve@example.com", "sales": 620, "date": "2024-10-05" },
+  { "id": 6, "name": "Frank", "email": "frank@example.com", "sales": 550, "date": "2024-10-06" },
+  { "id": 7, "name": "Grace", "email": "grace@example.com", "sales": 800, "date": "2024-10-07" },
+  { "id": 8, "name": "Hank", "email": "hank@example.com", "sales": 270, "date": "2024-10-08" },
+  { "id": 9, "name": "Ivy", "email": "ivy@example.com", "sales": 400, "date": "2024-10-09" },
+  { "id": 10, "name": "Jack", "email": "jack@example.com", "sales": 950, "date": "2024-10-10" },
+  { "id": 11, "name": "Karen", "email": "karen@example.com", "sales": 520, "date": "2024-10-11" },
+  { "id": 12, "name": "Leo", "email": "leo@example.com", "sales": 660, "date": "2024-10-12" },
+  { "id": 13, "name": "Mona", "email": "mona@example.com", "sales": 720, "date": "2024-10-13" },
+  { "id": 14, "name": "Nina", "email": "nina@example.com", "sales": 330, "date": "2024-10-14" },
+  { "id": 15, "name": "Oscar", "email": "oscar@example.com", "sales": 870, "date": "2024-10-15" },
+  { "id": 16, "name": "Paul", "email": "paul@example.com", "sales": 600, "date": "2024-10-16" },
+  { "id": 17, "name": "Quinn", "email": "quinn@example.com", "sales": 430, "date": "2024-10-17" },
+  { "id": 18, "name": "Rita", "email": "rita@example.com", "sales": 780, "date": "2024-10-18" },
+  { "id": 19, "name": "Sam", "email": "sam@example.com", "sales": 390, "date": "2024-10-19" },
+  { "id": 20, "name": "Tina", "email": "tina@example.com", "sales": 850, "date": "2024-10-20" }
+]
