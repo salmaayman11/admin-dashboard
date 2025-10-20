@@ -38,8 +38,10 @@ export default function LoginPage() {
     try {
     const { user, token } = await mockLoginApi(email, password);
 
-    localStorage.setItem("token", token);
-    localStorage.setItem("user", JSON.stringify(user));
+    if (typeof window !== "undefined") {
+      localStorage.setItem("token", token);
+      localStorage.setItem("user", JSON.stringify(user));
+    }
 
     dispatch(loginSuccess({ user, token }));
     router.push("/");
